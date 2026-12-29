@@ -58,6 +58,9 @@ npm run build
 - Java, Data Structures & Algorithms
 
 Built with ❤️ using React & passion for technology.
+<<<<<<< HEAD
 
 
 android
+=======
+>>>>>>> origin/main
