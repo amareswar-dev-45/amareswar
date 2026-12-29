@@ -1,0 +1,121 @@
+.achievements {
+  min-height: 100vh;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  padding: 5rem 0;
+  overflow: hidden;
+}
+
+.achievements-container {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.achievements-header-card {
+  max-width: 720px;
+  width: calc(100% - 4rem);
+  margin: 0 auto;
+  padding: 2rem 2.5rem;
+  text-align: center;
+}
+
+.achievements-subtitle {
+  color: #cbd5e1;
+  font-size: 1.02rem;
+  margin: 0;
+}
+
+.achievements-marquee {
+  width: 100%;
+  overflow: hidden;
+  padding: 1rem 0 1.5rem;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+}
+
+.achievements-track {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+  width: max-content;
+  will-change: transform;
+  animation: achievements-scroll 22s linear infinite;
+}
+
+.achievements-marquee:hover .achievements-track {
+  animation-play-state: paused;
+}
+
+.achievement-slide {
+  flex: 0 0 auto;
+  height: 360px;
+  padding: 0.65rem;
+  border-radius: 20px;
+  background: rgba(10, 16, 34, 0.68);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(0, 212, 255, 0.28);
+  box-shadow:
+    0 18px 36px -12px rgba(0, 0, 0, 0.75),
+    0 0 22px rgba(0, 212, 255, 0.12);
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.achievement-slide:hover {
+  transform: translateY(-6px) scale(1.03);
+  border-color: rgba(0, 212, 255, 0.65);
+  box-shadow:
+    0 24px 44px -10px rgba(0, 0, 0, 0.85),
+    0 0 32px rgba(0, 212, 255, 0.28);
+}
+
+.achievement-img {
+  height: 100%;
+  width: auto;
+  max-width: 600px;
+  object-fit: contain;
+  border-radius: 14px;
+  display: block;
+}
+
+@keyframes achievements-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@media (max-width: 768px) {
+  .achievements {
+    padding: 4rem 0;
+  }
+
+  .achievements-header-card {
+    width: calc(100% - 2.5rem);
+    padding: 1.5rem;
+  }
+
+  .achievement-slide {
+    height: 260px;
+    padding: 0.5rem;
+  }
+
+  .achievement-img {
+    max-width: 82vw;
+  }
+
+  .achievements-track {
+    gap: 1.15rem;
+    animation-duration: 18s;
+  }
+}

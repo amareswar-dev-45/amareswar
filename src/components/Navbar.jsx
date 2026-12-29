@@ -1,18 +1,45 @@
 import React from 'react';
 import './Navbar.css';
 
-const Navbar = () => {
+const NAV_ITEMS = [
+  { id: 'hero', label: 'Home' },
+  { id: 'about', label: 'About' },
+  { id: 'skills', label: 'Skills' },
+  { id: 'startup', label: 'Startup' },
+  { id: 'projects', label: 'Projects' },
+  { id: 'contact', label: 'Contact' },
+  { id: 'achievements', label: 'Achievements' },
+];
+
+const Navbar = ({ activeSection = 0, onNavigate }) => {
   return (
     <nav className="navbar">
       <div className="navbar-container">
-        <div className="navbar-logo">Amareswar Nayak</div>
+        <a
+          href="#hero"
+          className="navbar-logo"
+          onClick={(e) => {
+            e.preventDefault();
+            onNavigate?.('hero');
+          }}
+        >
+          Amareswar Nayak
+        </a>
         <ul className="navbar-menu">
-          <li><a href="#hero">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#startup">Startup</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
+          {NAV_ITEMS.map((item, idx) => (
+            <li key={item.id}>
+              <a
+                href={`#${item.id}`}
+                className={activeSection === idx ? 'active' : ''}
+                onClick={(e) => {
+                  e.preventDefault();
+                  onNavigate?.(item.id);
+                }}
+              >
+                {item.label}
+              </a>
+            </li>
+          ))}
         </ul>
       </div>
     </nav>

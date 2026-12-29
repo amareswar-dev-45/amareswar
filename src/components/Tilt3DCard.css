@@ -1,0 +1,50 @@
+.tilt-3d-card {
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
+  background: rgba(10, 16, 34, 0.62);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(0, 212, 255, 0.25);
+  border-radius: 20px;
+  box-shadow:
+    0 25px 50px -12px rgba(0, 0, 0, 0.75),
+    0 0 30px rgba(0, 212, 255, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  will-change: transform;
+}
+
+.tilt-3d-card:hover {
+  border-color: rgba(0, 212, 255, 0.6);
+  box-shadow:
+    0 35px 70px -15px rgba(0, 0, 0, 0.85),
+    0 0 45px rgba(0, 212, 255, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.tilt-3d-glare {
+  position: absolute;
+  inset: 0;
+  border-radius: 20px;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+  z-index: 1;
+}
+
+.tilt-3d-inner {
+  position: relative;
+  z-index: 2;
+  transform-style: preserve-3d;
+}
+
+.depth-layer-1 {
+  transform: translateZ(20px);
+}
+
+.depth-layer-2 {
+  transform: translateZ(40px);
+}
+
+.depth-layer-3 {
+  transform: translateZ(60px);
+}

@@ -1,21 +1,37 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  font-family: 'Arial', sans-serif;
-  line-height: 1.6;
-  color: #fff;
-  background: #0a0a0a;
-  cursor: none;
-}
-
 .App {
+  position: relative;
+  min-height: 100vh;
+  background: #04060e;
+  color: #f8fafc;
   overflow-x: hidden;
+}
+
+.main-3d-overlay {
+  position: relative;
+  z-index: 2;
+}
+
+.section-3d {
+  position: relative;
+  z-index: 2;
+}
+
+.section-kicker {
+  display: inline-block;
+  font-family: 'Courier New', monospace;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: #00d4ff;
+  margin-bottom: 0.6rem;
+}
+
+.section-title {
+  font-size: clamp(2rem, 4.5vw, 3rem);
+  font-weight: 900;
+  margin: 0 0 1.4rem;
+  background: linear-gradient(135deg, #ffffff 10%, #00d4ff 70%, #8b5cf6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }

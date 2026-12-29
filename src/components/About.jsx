@@ -1,27 +1,31 @@
 import React from 'react';
+import Tilt3DCard from './Tilt3DCard';
 import './About.css';
 
 const About = () => {
   return (
-    <section id="about" className="about">
+    <section id="about" className="about section-3d">
       <div className="about-container">
-        <h2 className="section-title">MY JOURNEY</h2>
-        <p className="about-text">
-          I am Amareswar Nayak, a Computer Science student passionate about building modern web applications and solving problems using Data Structures and Algorithms.
-        </p>
-        <p className="about-text">
-          I specialize in frontend development and full-stack technologies like React, Node.js, Express.js, MongoDB, and Supabase. I am currently strengthening my problem-solving skills by studying Java with Data Structures and Algorithms.
-        </p>
-        <p className="about-text">
-          I am also building a startup called LaunchXpax focused on helping students get better opportunities and internships.
-        </p>
-        <div className="about-tags">
-          <span className="tag">Problem Solver</span>
-          <span className="tag">Startup Builder</span>
-          <span className="tag">Creative Thinker</span>
-          <span className="tag">Team Player</span>
-          <span className="tag">Detail Oriented</span>
-        </div>
+        <Tilt3DCard className="about-card-3d" maxTilt={9} depth={32}>
+          <span className="section-kicker depth-layer-1">02 / ORIGIN STORY</span>
+          <h2 className="section-title depth-layer-2">MY JOURNEY</h2>
+          <p className="about-text depth-layer-1">
+            I'm Amareswar Nayak, a Computer Science student, aspiring Software Engineer, and Entrepreneur passionate about building impactful products and solving real-world problems.
+          </p>
+          <p className="about-text depth-layer-1">
+            I have professional experience as a Junior SDE Intern at FlashNow and specialize in MERN Stack, Java, DSA, and AI Engineering. I enjoy problem-solving, system design, software architecture, and turning ideas into scalable applications.
+          </p>
+          <p className="about-text depth-layer-1">
+            I'm also a State-Level Hackathon Winner, a freelancer with 5+ happy clients, and the founder of LaunchXpax, a startup focused on empowering students with career opportunities.
+          </p>
+          <div className="about-tags depth-layer-3">
+            <span className="tag">Problem Solver</span>
+            <span className="tag">FreeLancer</span>
+            <span className="tag">Creative Thinker</span>
+            <span className="tag">Team Player</span>
+            <span className="tag">Team Leader</span>
+          </div>
+        </Tilt3DCard>
       </div>
     </section>
   );
