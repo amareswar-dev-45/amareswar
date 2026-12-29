@@ -1,0 +1,10 @@
+.ad-banner-wrapper {
+  position: relative;
+  z-index: 2;
+  padding: 1.5rem 2rem;
+}
+
+.ad-banner-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}

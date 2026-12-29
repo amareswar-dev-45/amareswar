@@ -10,6 +10,7 @@ import Startup from './components/Startup';
 import Projects from './components/Projects';
 import Contact from './components/Contact';
 import Achievements from './components/Achievements';
+import AdBanner from './components/AdBanner';
 import Footer from './components/Footer';
 import Chatbot from './components/Chatbot';
 import './App.css';
@@ -66,6 +67,7 @@ function App() {
         <Contact />
         <Achievements />
       </main>
+      <AdBanner />
       <Footer />
       <Chatbot />
     </div>
